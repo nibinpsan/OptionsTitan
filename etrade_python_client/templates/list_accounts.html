@@ -1,0 +1,33 @@
+{% extends "base.html" %}
+{% block title %}Account List{% endblock %}
+{% block content %}
+<h2 class="card-title text-primary mb-4">Account List</h2>
+<table class="table table-bordered table-hover">
+    <thead class="table-light">
+        <tr>
+            <th>Account ID</th>
+            <th>Account Name</th>
+            <th>Account Type</th>
+            <th>Account Mode</th>
+            <th>Description</th>
+            <th>Institution Type</th>
+            <th>Status</th>
+            <th>Closed Date</th>
+        </tr>
+    </thead>
+    <tbody>
+    {% for acc in accounts %}
+        <tr>
+            <td>{{ acc.accountId }}</td>
+            <td>{{ acc.accountName }}</td>
+            <td>{{ acc.accountType }}</td>
+            <td>{{ acc.accountMode }}</td>
+            <td>{{ acc.accountDesc }}</td>
+            <td>{{ acc.institutionType }}</td>
+            <td>{{ acc.accountStatus }}</td>
+            <td>{{ acc.closedDate }}</td>
+        </tr>
+    {% endfor %}
+    </tbody>
+</table>
+{% endblock %}

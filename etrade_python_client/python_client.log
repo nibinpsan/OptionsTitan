@@ -1,0 +1,872 @@
+09/13/2025 03:26:04 PM Request Header: {'User-Agent': 'python-requests/2.32.5', 'Accept-Encoding': 'gzip, deflate', 'Accept': '*/*', 'Connection': 'keep-alive', 'Authorization': 'OAuth realm="",oauth_consumer_key="ded447f07a2cfa0f7a034126ee2f352a",oauth_nonce="db9a89dfaa8b973621bc18453f2f9c620613be21",oauth_signature_method="HMAC-SHA1",oauth_timestamp="1757791564",oauth_token="iY81TM0i8UgIZfKtAmi4xu%2BE91WQ8LRMRYzyV%2BWObR4%3D",oauth_version="1.0",oauth_signature="iPa7Ke5X3zv%2FTqkk%2FkNp3QcoXTw%3D"'}
+09/13/2025 03:26:04 PM Request Header: {'User-Agent': 'python-requests/2.32.5', 'Accept-Encoding': 'gzip, deflate', 'Accept': '*/*', 'Connection': 'keep-alive', 'Authorization': 'OAuth realm="",oauth_consumer_key="ded447f07a2cfa0f7a034126ee2f352a",oauth_nonce="db9a89dfaa8b973621bc18453f2f9c620613be21",oauth_signature_method="HMAC-SHA1",oauth_timestamp="1757791564",oauth_token="iY81TM0i8UgIZfKtAmi4xu%2BE91WQ8LRMRYzyV%2BWObR4%3D",oauth_version="1.0",oauth_signature="iPa7Ke5X3zv%2FTqkk%2FkNp3QcoXTw%3D"'}
+09/13/2025 03:26:04 PM Request Header: {'User-Agent': 'python-requests/2.32.5', 'Accept-Encoding': 'gzip, deflate', 'Accept': '*/*', 'Connection': 'keep-alive', 'Authorization': 'OAuth realm="",oauth_consumer_key="ded447f07a2cfa0f7a034126ee2f352a",oauth_nonce="db9a89dfaa8b973621bc18453f2f9c620613be21",oauth_signature_method="HMAC-SHA1",oauth_timestamp="1757791564",oauth_token="iY81TM0i8UgIZfKtAmi4xu%2BE91WQ8LRMRYzyV%2BWObR4%3D",oauth_version="1.0",oauth_signature="iPa7Ke5X3zv%2FTqkk%2FkNp3QcoXTw%3D"'}
+09/13/2025 03:26:04 PM Request Header: {'User-Agent': 'python-requests/2.32.5', 'Accept-Encoding': 'gzip, deflate', 'Accept': '*/*', 'Connection': 'keep-alive', 'Authorization': 'OAuth realm="",oauth_consumer_key="ded447f07a2cfa0f7a034126ee2f352a",oauth_nonce="db9a89dfaa8b973621bc18453f2f9c620613be21",oauth_signature_method="HMAC-SHA1",oauth_timestamp="1757791564",oauth_token="iY81TM0i8UgIZfKtAmi4xu%2BE91WQ8LRMRYzyV%2BWObR4%3D",oauth_version="1.0",oauth_signature="iPa7Ke5X3zv%2FTqkk%2FkNp3QcoXTw%3D"'}
+09/13/2025 03:26:04 PM Response Body: {
+    "AccountListResponse": {
+        "Accounts": {
+            "Account": [
+                {
+                    "accountDesc": "Brokerage",
+                    "accountId": "823145980",
+                    "accountIdKey": "dBZOKt9xDrtRSAOl4MSiiA",
+                    "accountMode": "IRA",
+                    "accountName": "NickName-1",
+                    "accountStatus": "ACTIVE",
+                    "accountType": "MARGIN",
+                    "closedDate": 0,
+                    "fcManagedMssbClosedAccount": false,
+                    "institutionType": "BROKERAGE",
+                    "shareWorksAccount": false
+                },
+                {
+                    "accountDesc": "Complete Savings",
+                    "accountId": "583156360",
+                    "accountIdKey": "vQMsebA1H5WltUfDkJP48g",
+                    "accountMode": "CASH",
+                    "accountName": "NickName-2",
+                    "accountStatus": "ACTIVE",
+                    "accountType": "INDIVIDUAL",
+                    "closedDate": 0,
+                    "fcManagedMssbClosedAccount": false,
+                    "institutionType": "BROKERAGE",
+                    "shareWorksAccount": false
+                },
+                {
+                    "accountDesc": "INDIVIDUAL",
+                    "accountId": "707004180",
+                    "accountIdKey": "6_Dpy0rmuQ9cu9IbTfvF2A",
+                    "accountMode": "CASH",
+                    "accountName": "NickName-3",
+                    "accountStatus": "ACTIVE",
+                    "accountType": "INDIVIDUAL",
+                    "closedDate": 0,
+                    "fcManagedMssbClosedAccount": false,
+                    "institutionType": "BROKERAGE",
+                    "shareWorksAccount": false
+                },
+                {
+                    "accountDesc": "INDIVIDUAL",
+                    "accountId": "835151430",
+                    "accountIdKey": "xj1Dc18FTqWPqkEEVUr5rw",
+                    "accountMode": "CASH",
+                    "accountName": "",
+                    "accountStatus": "CLOSED",
+                    "accountType": "CASH",
+                    "closedDate": 1521027780,
+                    "fcManagedMssbClosedAccount": false,
+                    "institutionType": "BROKERAGE",
+                    "shareWorksAccount": false
+                }
+            ]
+        }
+    }
+}
+09/13/2025 03:26:04 PM Response Body: {
+    "AccountListResponse": {
+        "Accounts": {
+            "Account": [
+                {
+                    "accountDesc": "Brokerage",
+                    "accountId": "823145980",
+                    "accountIdKey": "dBZOKt9xDrtRSAOl4MSiiA",
+                    "accountMode": "IRA",
+                    "accountName": "NickName-1",
+                    "accountStatus": "ACTIVE",
+                    "accountType": "MARGIN",
+                    "closedDate": 0,
+                    "fcManagedMssbClosedAccount": false,
+                    "institutionType": "BROKERAGE",
+                    "shareWorksAccount": false
+                },
+                {
+                    "accountDesc": "Complete Savings",
+                    "accountId": "583156360",
+                    "accountIdKey": "vQMsebA1H5WltUfDkJP48g",
+                    "accountMode": "CASH",
+                    "accountName": "NickName-2",
+                    "accountStatus": "ACTIVE",
+                    "accountType": "INDIVIDUAL",
+                    "closedDate": 0,
+                    "fcManagedMssbClosedAccount": false,
+                    "institutionType": "BROKERAGE",
+                    "shareWorksAccount": false
+                },
+                {
+                    "accountDesc": "INDIVIDUAL",
+                    "accountId": "707004180",
+                    "accountIdKey": "6_Dpy0rmuQ9cu9IbTfvF2A",
+                    "accountMode": "CASH",
+                    "accountName": "NickName-3",
+                    "accountStatus": "ACTIVE",
+                    "accountType": "INDIVIDUAL",
+                    "closedDate": 0,
+                    "fcManagedMssbClosedAccount": false,
+                    "institutionType": "BROKERAGE",
+                    "shareWorksAccount": false
+                },
+                {
+                    "accountDesc": "INDIVIDUAL",
+                    "accountId": "835151430",
+                    "accountIdKey": "xj1Dc18FTqWPqkEEVUr5rw",
+                    "accountMode": "CASH",
+                    "accountName": "",
+                    "accountStatus": "CLOSED",
+                    "accountType": "CASH",
+                    "closedDate": 1521027780,
+                    "fcManagedMssbClosedAccount": false,
+                    "institutionType": "BROKERAGE",
+                    "shareWorksAccount": false
+                }
+            ]
+        }
+    }
+}
+09/13/2025 03:26:04 PM Response Body: {
+    "AccountListResponse": {
+        "Accounts": {
+            "Account": [
+                {
+                    "accountDesc": "Brokerage",
+                    "accountId": "823145980",
+                    "accountIdKey": "dBZOKt9xDrtRSAOl4MSiiA",
+                    "accountMode": "IRA",
+                    "accountName": "NickName-1",
+                    "accountStatus": "ACTIVE",
+                    "accountType": "MARGIN",
+                    "closedDate": 0,
+                    "fcManagedMssbClosedAccount": false,
+                    "institutionType": "BROKERAGE",
+                    "shareWorksAccount": false
+                },
+                {
+                    "accountDesc": "Complete Savings",
+                    "accountId": "583156360",
+                    "accountIdKey": "vQMsebA1H5WltUfDkJP48g",
+                    "accountMode": "CASH",
+                    "accountName": "NickName-2",
+                    "accountStatus": "ACTIVE",
+                    "accountType": "INDIVIDUAL",
+                    "closedDate": 0,
+                    "fcManagedMssbClosedAccount": false,
+                    "institutionType": "BROKERAGE",
+                    "shareWorksAccount": false
+                },
+                {
+                    "accountDesc": "INDIVIDUAL",
+                    "accountId": "707004180",
+                    "accountIdKey": "6_Dpy0rmuQ9cu9IbTfvF2A",
+                    "accountMode": "CASH",
+                    "accountName": "NickName-3",
+                    "accountStatus": "ACTIVE",
+                    "accountType": "INDIVIDUAL",
+                    "closedDate": 0,
+                    "fcManagedMssbClosedAccount": false,
+                    "institutionType": "BROKERAGE",
+                    "shareWorksAccount": false
+                },
+                {
+                    "accountDesc": "INDIVIDUAL",
+                    "accountId": "835151430",
+                    "accountIdKey": "xj1Dc18FTqWPqkEEVUr5rw",
+                    "accountMode": "CASH",
+                    "accountName": "",
+                    "accountStatus": "CLOSED",
+                    "accountType": "CASH",
+                    "closedDate": 1521027780,
+                    "fcManagedMssbClosedAccount": false,
+                    "institutionType": "BROKERAGE",
+                    "shareWorksAccount": false
+                }
+            ]
+        }
+    }
+}
+09/13/2025 03:26:04 PM Response Body: {
+    "AccountListResponse": {
+        "Accounts": {
+            "Account": [
+                {
+                    "accountDesc": "Brokerage",
+                    "accountId": "823145980",
+                    "accountIdKey": "dBZOKt9xDrtRSAOl4MSiiA",
+                    "accountMode": "IRA",
+                    "accountName": "NickName-1",
+                    "accountStatus": "ACTIVE",
+                    "accountType": "MARGIN",
+                    "closedDate": 0,
+                    "fcManagedMssbClosedAccount": false,
+                    "institutionType": "BROKERAGE",
+                    "shareWorksAccount": false
+                },
+                {
+                    "accountDesc": "Complete Savings",
+                    "accountId": "583156360",
+                    "accountIdKey": "vQMsebA1H5WltUfDkJP48g",
+                    "accountMode": "CASH",
+                    "accountName": "NickName-2",
+                    "accountStatus": "ACTIVE",
+                    "accountType": "INDIVIDUAL",
+                    "closedDate": 0,
+                    "fcManagedMssbClosedAccount": false,
+                    "institutionType": "BROKERAGE",
+                    "shareWorksAccount": false
+                },
+                {
+                    "accountDesc": "INDIVIDUAL",
+                    "accountId": "707004180",
+                    "accountIdKey": "6_Dpy0rmuQ9cu9IbTfvF2A",
+                    "accountMode": "CASH",
+                    "accountName": "NickName-3",
+                    "accountStatus": "ACTIVE",
+                    "accountType": "INDIVIDUAL",
+                    "closedDate": 0,
+                    "fcManagedMssbClosedAccount": false,
+                    "institutionType": "BROKERAGE",
+                    "shareWorksAccount": false
+                },
+                {
+                    "accountDesc": "INDIVIDUAL",
+                    "accountId": "835151430",
+                    "accountIdKey": "xj1Dc18FTqWPqkEEVUr5rw",
+                    "accountMode": "CASH",
+                    "accountName": "",
+                    "accountStatus": "CLOSED",
+                    "accountType": "CASH",
+                    "closedDate": 1521027780,
+                    "fcManagedMssbClosedAccount": false,
+                    "institutionType": "BROKERAGE",
+                    "shareWorksAccount": false
+                }
+            ]
+        }
+    }
+}
+09/13/2025 03:27:57 PM Request url: https://apisb.etrade.com/v1/accounts/dBZOKt9xDrtRSAOl4MSiiA/balance.json
+09/13/2025 03:27:57 PM Request url: https://apisb.etrade.com/v1/accounts/dBZOKt9xDrtRSAOl4MSiiA/balance.json
+09/13/2025 03:27:57 PM Request url: https://apisb.etrade.com/v1/accounts/dBZOKt9xDrtRSAOl4MSiiA/balance.json
+09/13/2025 03:27:57 PM Request url: https://apisb.etrade.com/v1/accounts/dBZOKt9xDrtRSAOl4MSiiA/balance.json
+09/13/2025 03:27:57 PM Request Header: {'User-Agent': 'python-requests/2.32.5', 'Accept-Encoding': 'gzip, deflate', 'Accept': '*/*', 'Connection': 'keep-alive', 'consumerkey': 'ded447f07a2cfa0f7a034126ee2f352a', 'Cookie': 'JSESSIONID=CCC4E954F7490D7A50C7141EB2504F25.tomcat2', 'Authorization': 'OAuth realm="",oauth_consumer_key="ded447f07a2cfa0f7a034126ee2f352a",oauth_nonce="4ebfee3d713e9710cb67430b48f85d78fffb03d4",oauth_signature_method="HMAC-SHA1",oauth_timestamp="1757791677",oauth_token="iY81TM0i8UgIZfKtAmi4xu%2BE91WQ8LRMRYzyV%2BWObR4%3D",oauth_version="1.0",oauth_signature="f%2FeuakKSJlL3ZUAo3lF%2F93YcWPE%3D"'}
+09/13/2025 03:27:57 PM Request Header: {'User-Agent': 'python-requests/2.32.5', 'Accept-Encoding': 'gzip, deflate', 'Accept': '*/*', 'Connection': 'keep-alive', 'consumerkey': 'ded447f07a2cfa0f7a034126ee2f352a', 'Cookie': 'JSESSIONID=CCC4E954F7490D7A50C7141EB2504F25.tomcat2', 'Authorization': 'OAuth realm="",oauth_consumer_key="ded447f07a2cfa0f7a034126ee2f352a",oauth_nonce="4ebfee3d713e9710cb67430b48f85d78fffb03d4",oauth_signature_method="HMAC-SHA1",oauth_timestamp="1757791677",oauth_token="iY81TM0i8UgIZfKtAmi4xu%2BE91WQ8LRMRYzyV%2BWObR4%3D",oauth_version="1.0",oauth_signature="f%2FeuakKSJlL3ZUAo3lF%2F93YcWPE%3D"'}
+09/13/2025 03:27:57 PM Request Header: {'User-Agent': 'python-requests/2.32.5', 'Accept-Encoding': 'gzip, deflate', 'Accept': '*/*', 'Connection': 'keep-alive', 'consumerkey': 'ded447f07a2cfa0f7a034126ee2f352a', 'Cookie': 'JSESSIONID=CCC4E954F7490D7A50C7141EB2504F25.tomcat2', 'Authorization': 'OAuth realm="",oauth_consumer_key="ded447f07a2cfa0f7a034126ee2f352a",oauth_nonce="4ebfee3d713e9710cb67430b48f85d78fffb03d4",oauth_signature_method="HMAC-SHA1",oauth_timestamp="1757791677",oauth_token="iY81TM0i8UgIZfKtAmi4xu%2BE91WQ8LRMRYzyV%2BWObR4%3D",oauth_version="1.0",oauth_signature="f%2FeuakKSJlL3ZUAo3lF%2F93YcWPE%3D"'}
+09/13/2025 03:27:57 PM Request Header: {'User-Agent': 'python-requests/2.32.5', 'Accept-Encoding': 'gzip, deflate', 'Accept': '*/*', 'Connection': 'keep-alive', 'consumerkey': 'ded447f07a2cfa0f7a034126ee2f352a', 'Cookie': 'JSESSIONID=CCC4E954F7490D7A50C7141EB2504F25.tomcat2', 'Authorization': 'OAuth realm="",oauth_consumer_key="ded447f07a2cfa0f7a034126ee2f352a",oauth_nonce="4ebfee3d713e9710cb67430b48f85d78fffb03d4",oauth_signature_method="HMAC-SHA1",oauth_timestamp="1757791677",oauth_token="iY81TM0i8UgIZfKtAmi4xu%2BE91WQ8LRMRYzyV%2BWObR4%3D",oauth_version="1.0",oauth_signature="f%2FeuakKSJlL3ZUAo3lF%2F93YcWPE%3D"'}
+09/13/2025 03:27:57 PM Response Body: {
+    "BalanceResponse": {
+        "Cash": {
+            "fundsForOpenOrdersCash": 0.0,
+            "moneyMktBalance": 0.0
+        },
+        "Computed": {
+            "OpenCalls": {
+                "cashCall": 0.0
+            },
+            "RealTimeValues": {
+                "netMv": -454.22,
+                "netMvLong": 0.0,
+                "totalAccountValue": 0.0
+            },
+            "cashAvailableForInvestment": 0.0,
+            "cashAvailableForWithdrawal": 0.0,
+            "cashBalance": 0.0,
+            "fundsWithheldFromPurchasePower": 0.0,
+            "fundsWithheldFromWithdrawal": 0.0,
+            "netCash": -740.450013,
+            "settledCashForInvestment": 0.0,
+            "unSettledCashForInvestment": 0.0
+        },
+        "accountDescription": "",
+        "accountId": "833535350",
+        "accountType": "MARGIN",
+        "optionLevel": "LEVEL_4"
+    }
+}
+09/13/2025 03:27:57 PM Response Body: {
+    "BalanceResponse": {
+        "Cash": {
+            "fundsForOpenOrdersCash": 0.0,
+            "moneyMktBalance": 0.0
+        },
+        "Computed": {
+            "OpenCalls": {
+                "cashCall": 0.0
+            },
+            "RealTimeValues": {
+                "netMv": -454.22,
+                "netMvLong": 0.0,
+                "totalAccountValue": 0.0
+            },
+            "cashAvailableForInvestment": 0.0,
+            "cashAvailableForWithdrawal": 0.0,
+            "cashBalance": 0.0,
+            "fundsWithheldFromPurchasePower": 0.0,
+            "fundsWithheldFromWithdrawal": 0.0,
+            "netCash": -740.450013,
+            "settledCashForInvestment": 0.0,
+            "unSettledCashForInvestment": 0.0
+        },
+        "accountDescription": "",
+        "accountId": "833535350",
+        "accountType": "MARGIN",
+        "optionLevel": "LEVEL_4"
+    }
+}
+09/13/2025 03:27:57 PM Response Body: {
+    "BalanceResponse": {
+        "Cash": {
+            "fundsForOpenOrdersCash": 0.0,
+            "moneyMktBalance": 0.0
+        },
+        "Computed": {
+            "OpenCalls": {
+                "cashCall": 0.0
+            },
+            "RealTimeValues": {
+                "netMv": -454.22,
+                "netMvLong": 0.0,
+                "totalAccountValue": 0.0
+            },
+            "cashAvailableForInvestment": 0.0,
+            "cashAvailableForWithdrawal": 0.0,
+            "cashBalance": 0.0,
+            "fundsWithheldFromPurchasePower": 0.0,
+            "fundsWithheldFromWithdrawal": 0.0,
+            "netCash": -740.450013,
+            "settledCashForInvestment": 0.0,
+            "unSettledCashForInvestment": 0.0
+        },
+        "accountDescription": "",
+        "accountId": "833535350",
+        "accountType": "MARGIN",
+        "optionLevel": "LEVEL_4"
+    }
+}
+09/13/2025 03:27:57 PM Response Body: {
+    "BalanceResponse": {
+        "Cash": {
+            "fundsForOpenOrdersCash": 0.0,
+            "moneyMktBalance": 0.0
+        },
+        "Computed": {
+            "OpenCalls": {
+                "cashCall": 0.0
+            },
+            "RealTimeValues": {
+                "netMv": -454.22,
+                "netMvLong": 0.0,
+                "totalAccountValue": 0.0
+            },
+            "cashAvailableForInvestment": 0.0,
+            "cashAvailableForWithdrawal": 0.0,
+            "cashBalance": 0.0,
+            "fundsWithheldFromPurchasePower": 0.0,
+            "fundsWithheldFromWithdrawal": 0.0,
+            "netCash": -740.450013,
+            "settledCashForInvestment": 0.0,
+            "unSettledCashForInvestment": 0.0
+        },
+        "accountDescription": "",
+        "accountId": "833535350",
+        "accountType": "MARGIN",
+        "optionLevel": "LEVEL_4"
+    }
+}
+09/13/2025 03:28:04 PM Request url: https://apisb.etrade.com/v1/accounts/vQMsebA1H5WltUfDkJP48g/balance.json
+09/13/2025 03:28:04 PM Request url: https://apisb.etrade.com/v1/accounts/vQMsebA1H5WltUfDkJP48g/balance.json
+09/13/2025 03:28:04 PM Request url: https://apisb.etrade.com/v1/accounts/vQMsebA1H5WltUfDkJP48g/balance.json
+09/13/2025 03:28:04 PM Request url: https://apisb.etrade.com/v1/accounts/vQMsebA1H5WltUfDkJP48g/balance.json
+09/13/2025 03:28:04 PM Request Header: {'User-Agent': 'python-requests/2.32.5', 'Accept-Encoding': 'gzip, deflate', 'Accept': '*/*', 'Connection': 'keep-alive', 'consumerkey': 'ded447f07a2cfa0f7a034126ee2f352a', 'Cookie': 'JSESSIONID=698888980A006F00FA33B919BCCDF4A7.tomcat2', 'Authorization': 'OAuth realm="",oauth_consumer_key="ded447f07a2cfa0f7a034126ee2f352a",oauth_nonce="9005bd27cfb468a04d728b53dddebf6c37b320f4",oauth_signature_method="HMAC-SHA1",oauth_timestamp="1757791684",oauth_token="iY81TM0i8UgIZfKtAmi4xu%2BE91WQ8LRMRYzyV%2BWObR4%3D",oauth_version="1.0",oauth_signature="QRPI3SDI1FbQ5EHeDWxSQfiVj0k%3D"'}
+09/13/2025 03:28:04 PM Request Header: {'User-Agent': 'python-requests/2.32.5', 'Accept-Encoding': 'gzip, deflate', 'Accept': '*/*', 'Connection': 'keep-alive', 'consumerkey': 'ded447f07a2cfa0f7a034126ee2f352a', 'Cookie': 'JSESSIONID=698888980A006F00FA33B919BCCDF4A7.tomcat2', 'Authorization': 'OAuth realm="",oauth_consumer_key="ded447f07a2cfa0f7a034126ee2f352a",oauth_nonce="9005bd27cfb468a04d728b53dddebf6c37b320f4",oauth_signature_method="HMAC-SHA1",oauth_timestamp="1757791684",oauth_token="iY81TM0i8UgIZfKtAmi4xu%2BE91WQ8LRMRYzyV%2BWObR4%3D",oauth_version="1.0",oauth_signature="QRPI3SDI1FbQ5EHeDWxSQfiVj0k%3D"'}
+09/13/2025 03:28:04 PM Request Header: {'User-Agent': 'python-requests/2.32.5', 'Accept-Encoding': 'gzip, deflate', 'Accept': '*/*', 'Connection': 'keep-alive', 'consumerkey': 'ded447f07a2cfa0f7a034126ee2f352a', 'Cookie': 'JSESSIONID=698888980A006F00FA33B919BCCDF4A7.tomcat2', 'Authorization': 'OAuth realm="",oauth_consumer_key="ded447f07a2cfa0f7a034126ee2f352a",oauth_nonce="9005bd27cfb468a04d728b53dddebf6c37b320f4",oauth_signature_method="HMAC-SHA1",oauth_timestamp="1757791684",oauth_token="iY81TM0i8UgIZfKtAmi4xu%2BE91WQ8LRMRYzyV%2BWObR4%3D",oauth_version="1.0",oauth_signature="QRPI3SDI1FbQ5EHeDWxSQfiVj0k%3D"'}
+09/13/2025 03:28:04 PM Request Header: {'User-Agent': 'python-requests/2.32.5', 'Accept-Encoding': 'gzip, deflate', 'Accept': '*/*', 'Connection': 'keep-alive', 'consumerkey': 'ded447f07a2cfa0f7a034126ee2f352a', 'Cookie': 'JSESSIONID=698888980A006F00FA33B919BCCDF4A7.tomcat2', 'Authorization': 'OAuth realm="",oauth_consumer_key="ded447f07a2cfa0f7a034126ee2f352a",oauth_nonce="9005bd27cfb468a04d728b53dddebf6c37b320f4",oauth_signature_method="HMAC-SHA1",oauth_timestamp="1757791684",oauth_token="iY81TM0i8UgIZfKtAmi4xu%2BE91WQ8LRMRYzyV%2BWObR4%3D",oauth_version="1.0",oauth_signature="QRPI3SDI1FbQ5EHeDWxSQfiVj0k%3D"'}
+09/13/2025 03:28:04 PM Response Body: {
+    "BalanceResponse": {
+        "Cash": {
+            "fundsForOpenOrdersCash": 0.0,
+            "moneyMktBalance": 0.0
+        },
+        "Computed": {
+            "OpenCalls": {
+                "cashCall": 0.0
+            },
+            "RealTimeValues": {
+                "netMv": -454.22,
+                "netMvLong": 0.0,
+                "totalAccountValue": 0.0
+            },
+            "cashAvailableForInvestment": 0.0,
+            "cashAvailableForWithdrawal": 0.0,
+            "cashBalance": 0.0,
+            "fundsWithheldFromPurchasePower": 0.0,
+            "fundsWithheldFromWithdrawal": 0.0,
+            "netCash": -740.450013,
+            "settledCashForInvestment": 0.0,
+            "unSettledCashForInvestment": 0.0
+        },
+        "accountDescription": "",
+        "accountId": "833535350",
+        "accountType": "MARGIN",
+        "optionLevel": "LEVEL_4"
+    }
+}
+09/13/2025 03:28:04 PM Response Body: {
+    "BalanceResponse": {
+        "Cash": {
+            "fundsForOpenOrdersCash": 0.0,
+            "moneyMktBalance": 0.0
+        },
+        "Computed": {
+            "OpenCalls": {
+                "cashCall": 0.0
+            },
+            "RealTimeValues": {
+                "netMv": -454.22,
+                "netMvLong": 0.0,
+                "totalAccountValue": 0.0
+            },
+            "cashAvailableForInvestment": 0.0,
+            "cashAvailableForWithdrawal": 0.0,
+            "cashBalance": 0.0,
+            "fundsWithheldFromPurchasePower": 0.0,
+            "fundsWithheldFromWithdrawal": 0.0,
+            "netCash": -740.450013,
+            "settledCashForInvestment": 0.0,
+            "unSettledCashForInvestment": 0.0
+        },
+        "accountDescription": "",
+        "accountId": "833535350",
+        "accountType": "MARGIN",
+        "optionLevel": "LEVEL_4"
+    }
+}
+09/13/2025 03:28:04 PM Response Body: {
+    "BalanceResponse": {
+        "Cash": {
+            "fundsForOpenOrdersCash": 0.0,
+            "moneyMktBalance": 0.0
+        },
+        "Computed": {
+            "OpenCalls": {
+                "cashCall": 0.0
+            },
+            "RealTimeValues": {
+                "netMv": -454.22,
+                "netMvLong": 0.0,
+                "totalAccountValue": 0.0
+            },
+            "cashAvailableForInvestment": 0.0,
+            "cashAvailableForWithdrawal": 0.0,
+            "cashBalance": 0.0,
+            "fundsWithheldFromPurchasePower": 0.0,
+            "fundsWithheldFromWithdrawal": 0.0,
+            "netCash": -740.450013,
+            "settledCashForInvestment": 0.0,
+            "unSettledCashForInvestment": 0.0
+        },
+        "accountDescription": "",
+        "accountId": "833535350",
+        "accountType": "MARGIN",
+        "optionLevel": "LEVEL_4"
+    }
+}
+09/13/2025 03:28:04 PM Response Body: {
+    "BalanceResponse": {
+        "Cash": {
+            "fundsForOpenOrdersCash": 0.0,
+            "moneyMktBalance": 0.0
+        },
+        "Computed": {
+            "OpenCalls": {
+                "cashCall": 0.0
+            },
+            "RealTimeValues": {
+                "netMv": -454.22,
+                "netMvLong": 0.0,
+                "totalAccountValue": 0.0
+            },
+            "cashAvailableForInvestment": 0.0,
+            "cashAvailableForWithdrawal": 0.0,
+            "cashBalance": 0.0,
+            "fundsWithheldFromPurchasePower": 0.0,
+            "fundsWithheldFromWithdrawal": 0.0,
+            "netCash": -740.450013,
+            "settledCashForInvestment": 0.0,
+            "unSettledCashForInvestment": 0.0
+        },
+        "accountDescription": "",
+        "accountId": "833535350",
+        "accountType": "MARGIN",
+        "optionLevel": "LEVEL_4"
+    }
+}
+09/13/2025 03:28:12 PM Request url: https://apisb.etrade.com/v1/accounts/6_Dpy0rmuQ9cu9IbTfvF2A/balance.json
+09/13/2025 03:28:12 PM Request url: https://apisb.etrade.com/v1/accounts/6_Dpy0rmuQ9cu9IbTfvF2A/balance.json
+09/13/2025 03:28:12 PM Request url: https://apisb.etrade.com/v1/accounts/6_Dpy0rmuQ9cu9IbTfvF2A/balance.json
+09/13/2025 03:28:12 PM Request url: https://apisb.etrade.com/v1/accounts/6_Dpy0rmuQ9cu9IbTfvF2A/balance.json
+09/13/2025 03:28:12 PM Request Header: {'User-Agent': 'python-requests/2.32.5', 'Accept-Encoding': 'gzip, deflate', 'Accept': '*/*', 'Connection': 'keep-alive', 'consumerkey': 'ded447f07a2cfa0f7a034126ee2f352a', 'Cookie': 'JSESSIONID=97C950B7F4672B944B2DC51A0AC99E46.tomcat2', 'Authorization': 'OAuth realm="",oauth_consumer_key="ded447f07a2cfa0f7a034126ee2f352a",oauth_nonce="bee1cd2e2dc7fb06c1aff74a862830dfe59e113e",oauth_signature_method="HMAC-SHA1",oauth_timestamp="1757791692",oauth_token="iY81TM0i8UgIZfKtAmi4xu%2BE91WQ8LRMRYzyV%2BWObR4%3D",oauth_version="1.0",oauth_signature="vqe3urO4QpikZLG6RZSxWhcwVf4%3D"'}
+09/13/2025 03:28:12 PM Request Header: {'User-Agent': 'python-requests/2.32.5', 'Accept-Encoding': 'gzip, deflate', 'Accept': '*/*', 'Connection': 'keep-alive', 'consumerkey': 'ded447f07a2cfa0f7a034126ee2f352a', 'Cookie': 'JSESSIONID=97C950B7F4672B944B2DC51A0AC99E46.tomcat2', 'Authorization': 'OAuth realm="",oauth_consumer_key="ded447f07a2cfa0f7a034126ee2f352a",oauth_nonce="bee1cd2e2dc7fb06c1aff74a862830dfe59e113e",oauth_signature_method="HMAC-SHA1",oauth_timestamp="1757791692",oauth_token="iY81TM0i8UgIZfKtAmi4xu%2BE91WQ8LRMRYzyV%2BWObR4%3D",oauth_version="1.0",oauth_signature="vqe3urO4QpikZLG6RZSxWhcwVf4%3D"'}
+09/13/2025 03:28:12 PM Request Header: {'User-Agent': 'python-requests/2.32.5', 'Accept-Encoding': 'gzip, deflate', 'Accept': '*/*', 'Connection': 'keep-alive', 'consumerkey': 'ded447f07a2cfa0f7a034126ee2f352a', 'Cookie': 'JSESSIONID=97C950B7F4672B944B2DC51A0AC99E46.tomcat2', 'Authorization': 'OAuth realm="",oauth_consumer_key="ded447f07a2cfa0f7a034126ee2f352a",oauth_nonce="bee1cd2e2dc7fb06c1aff74a862830dfe59e113e",oauth_signature_method="HMAC-SHA1",oauth_timestamp="1757791692",oauth_token="iY81TM0i8UgIZfKtAmi4xu%2BE91WQ8LRMRYzyV%2BWObR4%3D",oauth_version="1.0",oauth_signature="vqe3urO4QpikZLG6RZSxWhcwVf4%3D"'}
+09/13/2025 03:28:12 PM Request Header: {'User-Agent': 'python-requests/2.32.5', 'Accept-Encoding': 'gzip, deflate', 'Accept': '*/*', 'Connection': 'keep-alive', 'consumerkey': 'ded447f07a2cfa0f7a034126ee2f352a', 'Cookie': 'JSESSIONID=97C950B7F4672B944B2DC51A0AC99E46.tomcat2', 'Authorization': 'OAuth realm="",oauth_consumer_key="ded447f07a2cfa0f7a034126ee2f352a",oauth_nonce="bee1cd2e2dc7fb06c1aff74a862830dfe59e113e",oauth_signature_method="HMAC-SHA1",oauth_timestamp="1757791692",oauth_token="iY81TM0i8UgIZfKtAmi4xu%2BE91WQ8LRMRYzyV%2BWObR4%3D",oauth_version="1.0",oauth_signature="vqe3urO4QpikZLG6RZSxWhcwVf4%3D"'}
+09/13/2025 03:28:12 PM Response Body: {
+    "BalanceResponse": {
+        "Cash": {
+            "fundsForOpenOrdersCash": 0.0,
+            "moneyMktBalance": 0.0
+        },
+        "Computed": {
+            "OpenCalls": {
+                "cashCall": 0.0
+            },
+            "RealTimeValues": {
+                "netMv": -454.22,
+                "netMvLong": 0.0,
+                "totalAccountValue": 0.0
+            },
+            "cashAvailableForInvestment": 0.0,
+            "cashAvailableForWithdrawal": 0.0,
+            "cashBalance": 0.0,
+            "fundsWithheldFromPurchasePower": 0.0,
+            "fundsWithheldFromWithdrawal": 0.0,
+            "netCash": -740.450013,
+            "settledCashForInvestment": 0.0,
+            "unSettledCashForInvestment": 0.0
+        },
+        "accountDescription": "",
+        "accountId": "833535350",
+        "accountType": "MARGIN",
+        "optionLevel": "LEVEL_4"
+    }
+}
+09/13/2025 03:28:12 PM Response Body: {
+    "BalanceResponse": {
+        "Cash": {
+            "fundsForOpenOrdersCash": 0.0,
+            "moneyMktBalance": 0.0
+        },
+        "Computed": {
+            "OpenCalls": {
+                "cashCall": 0.0
+            },
+            "RealTimeValues": {
+                "netMv": -454.22,
+                "netMvLong": 0.0,
+                "totalAccountValue": 0.0
+            },
+            "cashAvailableForInvestment": 0.0,
+            "cashAvailableForWithdrawal": 0.0,
+            "cashBalance": 0.0,
+            "fundsWithheldFromPurchasePower": 0.0,
+            "fundsWithheldFromWithdrawal": 0.0,
+            "netCash": -740.450013,
+            "settledCashForInvestment": 0.0,
+            "unSettledCashForInvestment": 0.0
+        },
+        "accountDescription": "",
+        "accountId": "833535350",
+        "accountType": "MARGIN",
+        "optionLevel": "LEVEL_4"
+    }
+}
+09/13/2025 03:28:12 PM Response Body: {
+    "BalanceResponse": {
+        "Cash": {
+            "fundsForOpenOrdersCash": 0.0,
+            "moneyMktBalance": 0.0
+        },
+        "Computed": {
+            "OpenCalls": {
+                "cashCall": 0.0
+            },
+            "RealTimeValues": {
+                "netMv": -454.22,
+                "netMvLong": 0.0,
+                "totalAccountValue": 0.0
+            },
+            "cashAvailableForInvestment": 0.0,
+            "cashAvailableForWithdrawal": 0.0,
+            "cashBalance": 0.0,
+            "fundsWithheldFromPurchasePower": 0.0,
+            "fundsWithheldFromWithdrawal": 0.0,
+            "netCash": -740.450013,
+            "settledCashForInvestment": 0.0,
+            "unSettledCashForInvestment": 0.0
+        },
+        "accountDescription": "",
+        "accountId": "833535350",
+        "accountType": "MARGIN",
+        "optionLevel": "LEVEL_4"
+    }
+}
+09/13/2025 03:28:12 PM Response Body: {
+    "BalanceResponse": {
+        "Cash": {
+            "fundsForOpenOrdersCash": 0.0,
+            "moneyMktBalance": 0.0
+        },
+        "Computed": {
+            "OpenCalls": {
+                "cashCall": 0.0
+            },
+            "RealTimeValues": {
+                "netMv": -454.22,
+                "netMvLong": 0.0,
+                "totalAccountValue": 0.0
+            },
+            "cashAvailableForInvestment": 0.0,
+            "cashAvailableForWithdrawal": 0.0,
+            "cashBalance": 0.0,
+            "fundsWithheldFromPurchasePower": 0.0,
+            "fundsWithheldFromWithdrawal": 0.0,
+            "netCash": -740.450013,
+            "settledCashForInvestment": 0.0,
+            "unSettledCashForInvestment": 0.0
+        },
+        "accountDescription": "",
+        "accountId": "833535350",
+        "accountType": "MARGIN",
+        "optionLevel": "LEVEL_4"
+    }
+}
+09/13/2025 03:29:32 PM Request Header: {'User-Agent': 'python-requests/2.32.5', 'Accept-Encoding': 'gzip, deflate', 'Accept': '*/*', 'Connection': 'keep-alive', 'Cookie': 'JSESSIONID=A1F029876934D88C95FB1FC12A5CAB1E.tomcat2', 'Authorization': 'OAuth realm="",oauth_consumer_key="ded447f07a2cfa0f7a034126ee2f352a",oauth_nonce="771c1c8e01334e96e03fea94f7de3c6e38365233",oauth_signature_method="HMAC-SHA1",oauth_timestamp="1757791772",oauth_token="iY81TM0i8UgIZfKtAmi4xu%2BE91WQ8LRMRYzyV%2BWObR4%3D",oauth_version="1.0",oauth_signature="5Q%2B%2BX4%2BobWnaGsUdwjC8YMv9ji8%3D"'}
+09/13/2025 03:29:32 PM Request Header: {'User-Agent': 'python-requests/2.32.5', 'Accept-Encoding': 'gzip, deflate', 'Accept': '*/*', 'Connection': 'keep-alive', 'Cookie': 'JSESSIONID=A1F029876934D88C95FB1FC12A5CAB1E.tomcat2', 'Authorization': 'OAuth realm="",oauth_consumer_key="ded447f07a2cfa0f7a034126ee2f352a",oauth_nonce="771c1c8e01334e96e03fea94f7de3c6e38365233",oauth_signature_method="HMAC-SHA1",oauth_timestamp="1757791772",oauth_token="iY81TM0i8UgIZfKtAmi4xu%2BE91WQ8LRMRYzyV%2BWObR4%3D",oauth_version="1.0",oauth_signature="5Q%2B%2BX4%2BobWnaGsUdwjC8YMv9ji8%3D"'}
+09/13/2025 03:29:32 PM Request Header: {'User-Agent': 'python-requests/2.32.5', 'Accept-Encoding': 'gzip, deflate', 'Accept': '*/*', 'Connection': 'keep-alive', 'Cookie': 'JSESSIONID=A1F029876934D88C95FB1FC12A5CAB1E.tomcat2', 'Authorization': 'OAuth realm="",oauth_consumer_key="ded447f07a2cfa0f7a034126ee2f352a",oauth_nonce="771c1c8e01334e96e03fea94f7de3c6e38365233",oauth_signature_method="HMAC-SHA1",oauth_timestamp="1757791772",oauth_token="iY81TM0i8UgIZfKtAmi4xu%2BE91WQ8LRMRYzyV%2BWObR4%3D",oauth_version="1.0",oauth_signature="5Q%2B%2BX4%2BobWnaGsUdwjC8YMv9ji8%3D"'}
+09/13/2025 03:29:32 PM Request Header: {'User-Agent': 'python-requests/2.32.5', 'Accept-Encoding': 'gzip, deflate', 'Accept': '*/*', 'Connection': 'keep-alive', 'Cookie': 'JSESSIONID=A1F029876934D88C95FB1FC12A5CAB1E.tomcat2', 'Authorization': 'OAuth realm="",oauth_consumer_key="ded447f07a2cfa0f7a034126ee2f352a",oauth_nonce="771c1c8e01334e96e03fea94f7de3c6e38365233",oauth_signature_method="HMAC-SHA1",oauth_timestamp="1757791772",oauth_token="iY81TM0i8UgIZfKtAmi4xu%2BE91WQ8LRMRYzyV%2BWObR4%3D",oauth_version="1.0",oauth_signature="5Q%2B%2BX4%2BobWnaGsUdwjC8YMv9ji8%3D"'}
+09/13/2025 03:29:32 PM Response Body: {
+    "AccountListResponse": {
+        "Accounts": {
+            "Account": [
+                {
+                    "accountDesc": "Brokerage",
+                    "accountId": "823145980",
+                    "accountIdKey": "dBZOKt9xDrtRSAOl4MSiiA",
+                    "accountMode": "IRA",
+                    "accountName": "NickName-1",
+                    "accountStatus": "ACTIVE",
+                    "accountType": "MARGIN",
+                    "closedDate": 0,
+                    "fcManagedMssbClosedAccount": false,
+                    "institutionType": "BROKERAGE",
+                    "shareWorksAccount": false
+                },
+                {
+                    "accountDesc": "Complete Savings",
+                    "accountId": "583156360",
+                    "accountIdKey": "vQMsebA1H5WltUfDkJP48g",
+                    "accountMode": "CASH",
+                    "accountName": "NickName-2",
+                    "accountStatus": "ACTIVE",
+                    "accountType": "INDIVIDUAL",
+                    "closedDate": 0,
+                    "fcManagedMssbClosedAccount": false,
+                    "institutionType": "BROKERAGE",
+                    "shareWorksAccount": false
+                },
+                {
+                    "accountDesc": "INDIVIDUAL",
+                    "accountId": "707004180",
+                    "accountIdKey": "6_Dpy0rmuQ9cu9IbTfvF2A",
+                    "accountMode": "CASH",
+                    "accountName": "NickName-3",
+                    "accountStatus": "ACTIVE",
+                    "accountType": "INDIVIDUAL",
+                    "closedDate": 0,
+                    "fcManagedMssbClosedAccount": false,
+                    "institutionType": "BROKERAGE",
+                    "shareWorksAccount": false
+                },
+                {
+                    "accountDesc": "INDIVIDUAL",
+                    "accountId": "835151430",
+                    "accountIdKey": "xj1Dc18FTqWPqkEEVUr5rw",
+                    "accountMode": "CASH",
+                    "accountName": "",
+                    "accountStatus": "CLOSED",
+                    "accountType": "CASH",
+                    "closedDate": 1521027780,
+                    "fcManagedMssbClosedAccount": false,
+                    "institutionType": "BROKERAGE",
+                    "shareWorksAccount": false
+                }
+            ]
+        }
+    }
+}
+09/13/2025 03:29:32 PM Response Body: {
+    "AccountListResponse": {
+        "Accounts": {
+            "Account": [
+                {
+                    "accountDesc": "Brokerage",
+                    "accountId": "823145980",
+                    "accountIdKey": "dBZOKt9xDrtRSAOl4MSiiA",
+                    "accountMode": "IRA",
+                    "accountName": "NickName-1",
+                    "accountStatus": "ACTIVE",
+                    "accountType": "MARGIN",
+                    "closedDate": 0,
+                    "fcManagedMssbClosedAccount": false,
+                    "institutionType": "BROKERAGE",
+                    "shareWorksAccount": false
+                },
+                {
+                    "accountDesc": "Complete Savings",
+                    "accountId": "583156360",
+                    "accountIdKey": "vQMsebA1H5WltUfDkJP48g",
+                    "accountMode": "CASH",
+                    "accountName": "NickName-2",
+                    "accountStatus": "ACTIVE",
+                    "accountType": "INDIVIDUAL",
+                    "closedDate": 0,
+                    "fcManagedMssbClosedAccount": false,
+                    "institutionType": "BROKERAGE",
+                    "shareWorksAccount": false
+                },
+                {
+                    "accountDesc": "INDIVIDUAL",
+                    "accountId": "707004180",
+                    "accountIdKey": "6_Dpy0rmuQ9cu9IbTfvF2A",
+                    "accountMode": "CASH",
+                    "accountName": "NickName-3",
+                    "accountStatus": "ACTIVE",
+                    "accountType": "INDIVIDUAL",
+                    "closedDate": 0,
+                    "fcManagedMssbClosedAccount": false,
+                    "institutionType": "BROKERAGE",
+                    "shareWorksAccount": false
+                },
+                {
+                    "accountDesc": "INDIVIDUAL",
+                    "accountId": "835151430",
+                    "accountIdKey": "xj1Dc18FTqWPqkEEVUr5rw",
+                    "accountMode": "CASH",
+                    "accountName": "",
+                    "accountStatus": "CLOSED",
+                    "accountType": "CASH",
+                    "closedDate": 1521027780,
+                    "fcManagedMssbClosedAccount": false,
+                    "institutionType": "BROKERAGE",
+                    "shareWorksAccount": false
+                }
+            ]
+        }
+    }
+}
+09/13/2025 03:29:32 PM Response Body: {
+    "AccountListResponse": {
+        "Accounts": {
+            "Account": [
+                {
+                    "accountDesc": "Brokerage",
+                    "accountId": "823145980",
+                    "accountIdKey": "dBZOKt9xDrtRSAOl4MSiiA",
+                    "accountMode": "IRA",
+                    "accountName": "NickName-1",
+                    "accountStatus": "ACTIVE",
+                    "accountType": "MARGIN",
+                    "closedDate": 0,
+                    "fcManagedMssbClosedAccount": false,
+                    "institutionType": "BROKERAGE",
+                    "shareWorksAccount": false
+                },
+                {
+                    "accountDesc": "Complete Savings",
+                    "accountId": "583156360",
+                    "accountIdKey": "vQMsebA1H5WltUfDkJP48g",
+                    "accountMode": "CASH",
+                    "accountName": "NickName-2",
+                    "accountStatus": "ACTIVE",
+                    "accountType": "INDIVIDUAL",
+                    "closedDate": 0,
+                    "fcManagedMssbClosedAccount": false,
+                    "institutionType": "BROKERAGE",
+                    "shareWorksAccount": false
+                },
+                {
+                    "accountDesc": "INDIVIDUAL",
+                    "accountId": "707004180",
+                    "accountIdKey": "6_Dpy0rmuQ9cu9IbTfvF2A",
+                    "accountMode": "CASH",
+                    "accountName": "NickName-3",
+                    "accountStatus": "ACTIVE",
+                    "accountType": "INDIVIDUAL",
+                    "closedDate": 0,
+                    "fcManagedMssbClosedAccount": false,
+                    "institutionType": "BROKERAGE",
+                    "shareWorksAccount": false
+                },
+                {
+                    "accountDesc": "INDIVIDUAL",
+                    "accountId": "835151430",
+                    "accountIdKey": "xj1Dc18FTqWPqkEEVUr5rw",
+                    "accountMode": "CASH",
+                    "accountName": "",
+                    "accountStatus": "CLOSED",
+                    "accountType": "CASH",
+                    "closedDate": 1521027780,
+                    "fcManagedMssbClosedAccount": false,
+                    "institutionType": "BROKERAGE",
+                    "shareWorksAccount": false
+                }
+            ]
+        }
+    }
+}
+09/13/2025 03:29:32 PM Response Body: {
+    "AccountListResponse": {
+        "Accounts": {
+            "Account": [
+                {
+                    "accountDesc": "Brokerage",
+                    "accountId": "823145980",
+                    "accountIdKey": "dBZOKt9xDrtRSAOl4MSiiA",
+                    "accountMode": "IRA",
+                    "accountName": "NickName-1",
+                    "accountStatus": "ACTIVE",
+                    "accountType": "MARGIN",
+                    "closedDate": 0,
+                    "fcManagedMssbClosedAccount": false,
+                    "institutionType": "BROKERAGE",
+                    "shareWorksAccount": false
+                },
+                {
+                    "accountDesc": "Complete Savings",
+                    "accountId": "583156360",
+                    "accountIdKey": "vQMsebA1H5WltUfDkJP48g",
+                    "accountMode": "CASH",
+                    "accountName": "NickName-2",
+                    "accountStatus": "ACTIVE",
+                    "accountType": "INDIVIDUAL",
+                    "closedDate": 0,
+                    "fcManagedMssbClosedAccount": false,
+                    "institutionType": "BROKERAGE",
+                    "shareWorksAccount": false
+                },
+                {
+                    "accountDesc": "INDIVIDUAL",
+                    "accountId": "707004180",
+                    "accountIdKey": "6_Dpy0rmuQ9cu9IbTfvF2A",
+                    "accountMode": "CASH",
+                    "accountName": "NickName-3",
+                    "accountStatus": "ACTIVE",
+                    "accountType": "INDIVIDUAL",
+                    "closedDate": 0,
+                    "fcManagedMssbClosedAccount": false,
+                    "institutionType": "BROKERAGE",
+                    "shareWorksAccount": false
+                },
+                {
+                    "accountDesc": "INDIVIDUAL",
+                    "accountId": "835151430",
+                    "accountIdKey": "xj1Dc18FTqWPqkEEVUr5rw",
+                    "accountMode": "CASH",
+                    "accountName": "",
+                    "accountStatus": "CLOSED",
+                    "accountType": "CASH",
+                    "closedDate": 1521027780,
+                    "fcManagedMssbClosedAccount": false,
+                    "institutionType": "BROKERAGE",
+                    "shareWorksAccount": false
+                }
+            ]
+        }
+    }
+}

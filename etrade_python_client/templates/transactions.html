@@ -1,0 +1,57 @@
+{% extends "base.html" %}
+{% block title %}Account Transactions{% endblock %}
+{% block content %}
+<h2 class="card-title text-info mb-4">Account Transactions</h2>
+<form method="get" action="/transactions" class="mb-4">
+    <div class="row g-2 align-items-center">
+        <div class="col-auto">
+            <label for="accountIdKey" class="form-label mb-0">Select Account:</label>
+        </div>
+        <div class="col-auto">
+            <select name="accountIdKey" id="accountIdKey" class="form-select" onchange="this.form.submit()">
+                <option value="">-- Choose Account --</option>
+                {% for account in accounts %}
+                    <option value="{{ account.accountIdKey }}" {% if account.accountIdKey == selected_accountIdKey %}selected{% endif %}>
+                        {{ account.accountName or account.accountId }} ({{ account.accountType }})
+                    </option>
+                {% endfor %}
+            </select>
+        </div>
+    </div>
+</form>
+
+{% if selected_account %}
+    <div class="mb-2">
+        <strong>Account Name:</strong> {{ selected_account.accountName }}<br>
+        <strong>Account ID:</strong> {{ selected_account.accountId }}<br>
+        <strong>Account Type:</strong> {{ selected_account.accountType }}<br>
+        <strong>Institution Type:</strong> {{ selected_account.institutionType }}
+    </div>
+    {% if transactions %}
+        <table class="table table-bordered table-hover">
+            <thead class="table-light">
+                <tr>
+                    <th>Date</th>
+                    <th>Type</th>
+                    <th>Description</th>
+                    <th>Amount</th>
+                    <th>Symbol</th>
+                </tr>
+            </thead>
+            <tbody>
+                {% for txn in transactions %}
+                <tr>
+                    <td>{{ txn.transactionDate }}</td>
+                    <td>{{ txn.transactionType }}</td>
+                    <td>{{ txn.description }}</td>
+                    <td>{{ txn.amount }}</td>
+                    <td>{{ txn.symbol }}</td>
+                </tr>
+                {% endfor %}
+            </tbody>
+        </table>
+    {% else %}
+        <div class="alert alert-warning">No transactions found for this account.</div>
+    {% endif %}
+{% endif %}
+{% endblock %}

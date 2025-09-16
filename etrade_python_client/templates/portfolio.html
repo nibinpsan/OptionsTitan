@@ -1,0 +1,54 @@
+{% extends "base.html" %}
+{% block title %}Portfolio{% endblock %}
+{% block content %}
+<h2 class="card-title text-primary mb-4">Portfolio</h2>
+<form method="get" action="/" class="mb-4">
+    <div class="row g-2 align-items-center">
+        <div class="col-auto">
+            <label for="accountIdKey" class="form-label mb-0">Select Account:</label>
+        </div>
+        <div class="col-auto">
+            <select name="accountIdKey" id="accountIdKey" class="form-select" onchange="this.form.submit()">
+                {% for account in accounts %}
+                    <option value="{{ account.accountIdKey }}" {% if account.accountIdKey == selected_accountIdKey %}selected{% endif %}>
+                        {{ account.accountName or account.accountId }} ({{ account.accountType }})
+                    </option>
+                {% endfor %}
+            </select>
+        </div>
+    </div>
+</form>
+{% if error_msg %}
+    <div class="alert alert-danger">{{ error_msg }}</div>
+{% endif %}
+{% if positions %}
+    <table class="table table-bordered table-hover">
+        <thead class="table-light">
+            <tr>
+                <th>Symbol</th>
+                <th>Description</th>
+                <th>Quantity</th>
+                <th>Type</th>
+                <th>Market Value</th>
+                <th>Day's Gain</th>
+                <th>Total Gain</th>
+            </tr>
+        </thead>
+        <tbody>
+            {% for pos in positions %}
+            <tr>
+                <td>{{ pos.Product.symbol if pos.Product else pos.Product }}</td>
+                <td>{{ pos.symbolDescription }}</td>
+                <td>{{ pos.quantity }}</td>
+                <td>{{ pos.positionType }}</td>
+                <td>{{ pos.marketValue }}</td>
+                <td>{{ pos.daysGain }}</td>
+                <td>{{ pos.totalGain }}</td>
+            </tr>
+            {% endfor %}
+        </tbody>
+    </table>
+{% else %}
+    <div class="alert alert-warning">No positions found for this account.</div>
+{% endif %}
+{% endblock %}

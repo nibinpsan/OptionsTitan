@@ -1,0 +1,45 @@
+{% extends "base.html" %}
+{% block title %}Account Balances{% endblock %}
+{% block content %}
+<h2 class="card-title text-info mb-4">Account Balances</h2>
+{% for item in all_balances %}
+    <div class="mb-4">
+        <div class="mb-2">
+            <strong>Account Name:</strong> {{ item.account.accountName }}<br>
+            <strong>Account ID:</strong> {{ item.account.accountId }}<br>
+            <strong>Account Type:</strong> {{ item.account.accountType }}<br>
+            <strong>Institution Type:</strong> {{ item.account.institutionType }}
+        </div>
+        {% if item.parsed_balance and item.parsed_balance.Computed %}
+            <table class="table table-bordered table-hover">
+                <thead class="table-light">
+                    <tr>
+                        <th>Net Cash</th>
+                        <th>Cash Balance</th>
+                        <th>Cash Available for Investment</th>
+                        <th>Cash Available for Withdrawal</th>
+                        <th>Total Account Value</th>
+                        <th>Net Market Value</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>{{ item.parsed_balance.Computed.netCash }}</td>
+                        <td>{{ item.parsed_balance.Computed.cashBalance }}</td>
+                        <td>{{ item.parsed_balance.Computed.cashAvailableForInvestment }}</td>
+                        <td>{{ item.parsed_balance.Computed.cashAvailableForWithdrawal }}</td>
+                        <td>{{ item.parsed_balance.Computed.RealTimeValues.totalAccountValue }}</td>
+                        <td>{{ item.parsed_balance.Computed.RealTimeValues.netMv }}</td>
+                    </tr>
+                </tbody>
+            </table>
+        {% elif item.raw_balance %}
+            <div class="alert alert-warning">
+                <strong>Sandbox API returned raw XML data:</strong>
+                <pre style="white-space: pre-wrap;">{{ item.raw_balance }}</pre>
+            </div>
+        {% endif %}
+        <hr>
+    </div>
+{% endfor %}
+{% endblock %}

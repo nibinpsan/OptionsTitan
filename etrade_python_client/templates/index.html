@@ -1,0 +1,14 @@
+{% extends "base.html" %}
+{% block title %}E*TRADE Dashboard{% endblock %}
+{% block content %}
+<h2 class="card-title text-primary mb-4">Welcome to E*TRADE FastAPI Dashboard</h2>
+{% if session_active %}
+    <div class="alert alert-success">Session active.</div>
+    <ul class="list-group mb-4">
+        <li class="list-group-item">Use the menu on the left to access account features.</li>
+    </ul>
+{% else %}
+    <div class="alert alert-warning">No session.</div>
+    <a href="/login" class="btn btn-primary">Login with E*TRADE</a>
+{% endif %}
+{% endblock %}
